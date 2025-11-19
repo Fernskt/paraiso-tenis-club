@@ -1,0 +1,13 @@
+.env
+/node_modules
+/dist
+/.vscode
+/build
+/.DS_Store
+/.idea
+/.env.local
+/.env.development.local
+/.env.test.local
+/.env.production.local
+/coverage
+/npm-debug.log*
